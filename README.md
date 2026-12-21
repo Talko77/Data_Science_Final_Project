@@ -1,5 +1,8 @@
 # TabaTrack: data
 
+ Jira project - https://tabatrack.atlassian.net/jira/software/projects/KAN/boards/2?filter=&groupBy=none
+
+ 
 A dataset for predicting the timing and fate of Israeli planning schemes (תב"עות). Snapshot taken 2026-11-21.
 
 Files in this Drive folder:
